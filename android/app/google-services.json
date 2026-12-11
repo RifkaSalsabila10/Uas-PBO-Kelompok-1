@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "10769903285",
+    "project_id": "elektro-19eac",
+    "storage_bucket": "elektro-19eac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:10769903285:android:c53b02461424b7776ed8fc",
+        "android_client_info": {
+          "package_name": "com.polman.elektro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2GheJtMyRaCrmSG6HHERk1RsqNs2cCAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
